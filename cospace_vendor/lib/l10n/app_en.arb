@@ -1,0 +1,164 @@
+{
+  "@@locale": "en",
+  "appTitle": "CoSpace Vendor",
+  "vendorDashboard": "Vendor Dashboard",
+  "venuesTab": "Venues",
+  "categoriesTab": "Categories",
+  "bookingsTab": "Bookings",
+  "notificationsTab": "Notifications",
+  "categories": "Workspace Categories",
+  "addCategory": "Add Category",
+  "categoryName": "Category Name",
+  "enterCategoryName": "Enter category name",
+  "deleteCategory": "Delete Category",
+  "confirmDeleteCategory": "Are you sure you want to delete this category?",
+  "categoryAddedSuccess": "Category added successfully!",
+  "categoryDeletedSuccess": "Category deleted successfully!",
+  "noCategoriesYet": "No categories added yet.",
+  "addCategoryHint": "Add categories like Silent Study Rooms, Podcast Studios, etc.",
+  "addVenue": "Add Workspace Venue",
+  "registerVenue": "Register New Venue",
+  "venueName": "Venue Name",
+  "enterVenueName": "Enter venue name",
+  "venueDescription": "Venue Description",
+  "enterVenueDescription": "Enter venue description",
+  "selectCategory": "Select Category",
+  "selectCategoryPlaceholder": "Choose a category",
+  "venueImage": "Venue Image",
+  "pickFromGallery": "Gallery",
+  "takeFromCamera": "Camera",
+  "changeImage": "Change Image",
+  "roomsCount": "Number of Rooms / Workstations",
+  "seatsPerRoomInfo": "Seats per room: up to 6 seats",
+  "dailyTimeSlotsInfo": "5 fixed slots: 09:00, 11:00, 13:00, 15:00, 17:00",
+  "gpsCoordinates": "GPS Geolocation",
+  "gpsAutoNotice": "Coordinates are captured automatically via device GPS",
+  "captureLocation": "Capture GPS Location",
+  "fetchingLocation": "Fetching GPS coordinates...",
+  "locationCapturedSuccess": "GPS location captured successfully",
+  "locationError": "Failed to capture GPS. Please enable location services.",
+  "saveVenue": "Save Venue",
+  "venueAddedSuccess": "Workspace venue registered successfully!",
+  "noVenuesYet": "No venues registered yet.",
+  "addVenueHint": "Click the button below to register your first co-working space.",
+  "bookedRooms": "Booked Rooms & Slots",
+  "bookingDetails": "Booking Details",
+  "roomNumber": "Room #{number}",
+  "@roomNumber": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "seatsBooked": "{count} Seats",
+  "@seatsBooked": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "customer": "Customer",
+  "date": "Date",
+  "time": "Time Slot",
+  "noBookingsYet": "No bookings received yet.",
+  "filterByVenue": "Filter by venue",
+  "allVenues": "All Venues",
+  "realTimeNotifications": "Real-Time Booking Notifications",
+  "newBookingNotification": "New Booking Alert!",
+  "newBookingMessage": "{customer} booked Room #{room} at {venue} on {date} at {time}",
+  "@newBookingMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "noNotificationsYet": "No notifications received yet.",
+  "markAllAsRead": "Mark all as read",
+  "sendTestNotification": "Send Test Notification",
+  "testNotificationSent": "Test notification sent successfully!",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "retry": "Retry",
+  "error": "An error occurred",
+  "lightMode": "Light Mode",
+  "darkMode": "Dark Mode",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "fieldRequired": "This field is required",
+  "minRoomsValidation": "At least 1 room is required",
+  "pleaseSelectImage": "Please select or capture a venue image",
+  "pleaseCaptureGps": "Please capture GPS location before saving",
+  "pleaseSelectCategory": "Please select a workspace category",
+  "confirmDeleteVenue": "Are you sure you want to delete this venue?",
+  "editVenue": "Edit Workspace Venue",
+  "saveChanges": "Save Changes",
+  "venueUpdatedSuccess": "Venue updated successfully!",
+  "edit": "Edit",
+  "cancelled": "Cancelled",
+  "confirmed": "Confirmed",
+  "status": "Status",
+  "close": "Close",
+  "openInGoogleMaps": "Open in Google Maps",
+  "unableToOpenMaps": "Could not open Google Maps",
+  "imageLoadError": "Could not load selected image",
+  "seatsPerRoom": "Seats per Room (Max 6)",
+  "defaultCustomerName": "Customer",
+  "notifBookingCreatedTitle": "New Booking",
+  "notifBookingCancelledTitle": "Booking Cancelled",
+  "notifBookingCancelledMessage": "{customer} cancelled Room #{room} at {venue} on {date} at {time}",
+  "@notifBookingCancelledMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "notifBookingRescheduledTitle": "Booking Rescheduled",
+  "notifBookingRescheduledMessage": "{customer} rescheduled Room #{room} at {venue} to {date} at {time}",
+  "@notifBookingRescheduledMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "notifBookingRescheduledDetailMessage": "{customer} rescheduled Room #{room} at {venue} to {date} at {time} (was {oldDate} {oldTime})",
+  "@notifBookingRescheduledDetailMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" },
+      "oldDate": { "type": "String" },
+      "oldTime": { "type": "String" }
+    }
+  },
+  "notifSeatsUpdatedTitle": "Seats Updated",
+  "notifSeatsUpdatedMessage": "{customer} updated seats for Room #{room} at {venue}",
+  "@notifSeatsUpdatedMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" }
+    }
+  },
+  "notifSeatsUpdatedDetailMessage": "{customer} updated seats for Room #{room} at {venue} from {oldSeats} to {newSeats}",
+  "@notifSeatsUpdatedDetailMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "oldSeats": { "type": "int" },
+      "newSeats": { "type": "int" }
+    }
+  },
+  "categoryAlreadyExists": "A category with this name already exists"
+}

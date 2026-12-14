@@ -1,0 +1,57 @@
+name: cospace_vendor
+description: "Co-Working Space & Meeting Room Reservation - Vendor App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # State Management (MVVM + Cubit)
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+
+  # Firebase Core & Backend Services
+  firebase_core: ^3.15.2
+  cloud_firestore: ^5.6.12
+
+  # Device Hardware Services
+  geolocator: ^13.0.2
+  image_picker: ^1.1.2
+  flutter_local_notifications: ^18.0.1
+  url_launcher: ^6.3.1
+
+  # Local Persistence
+  shared_preferences: ^2.5.3
+  web: ^1.1.1
+
+  # UI, Responsiveness & Visual Effects
+  flutter_screenutil: ^5.9.3
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+        - asset: assets/fonts/NotoSansArabic-Bold.ttf
+          weight: 700

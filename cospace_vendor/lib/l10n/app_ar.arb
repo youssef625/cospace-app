@@ -1,0 +1,164 @@
+{
+  "@@locale": "ar",
+  "appTitle": "كوسبيس المالك",
+  "vendorDashboard": "لوحة تحكم المالك",
+  "venuesTab": "المساحات",
+  "categoriesTab": "التصنيفات",
+  "bookingsTab": "الحجوزات",
+  "notificationsTab": "الإشعارات",
+  "categories": "تصنيفات مساحات العمل",
+  "addCategory": "إضافة تصنيف",
+  "categoryName": "اسم التصنيف",
+  "enterCategoryName": "أدخل اسم التصنيف",
+  "deleteCategory": "حذف التصنيف",
+  "confirmDeleteCategory": "هل أنت متأكد من رغبتك في حذف هذا التصنيف؟",
+  "categoryAddedSuccess": "تمت إضافة التصنيف بنجاح!",
+  "categoryDeletedSuccess": "تم حذف التصنيف بنجاح!",
+  "noCategoriesYet": "لا توجد تصنيفات مضافة حتى الآن.",
+  "addCategoryHint": "أضف تصنيفات مثل غرف المذاكرة الهادئة، استوديوهات البودكاست، إلخ.",
+  "addVenue": "إضافة مساحة عمل",
+  "registerVenue": "تسجيل مساحة جديدة",
+  "venueName": "اسم المكان",
+  "enterVenueName": "أدخل اسم مساحة العمل",
+  "venueDescription": "وصف المكان",
+  "enterVenueDescription": "أدخل وصف المكان وتفاصيله",
+  "selectCategory": "اختر التصنيف",
+  "selectCategoryPlaceholder": "اختر تصنيف مساحة العمل",
+  "venueImage": "صورة المكان",
+  "pickFromGallery": "المعرض",
+  "takeFromCamera": "الكاميرا",
+  "changeImage": "تغيير الصورة",
+  "roomsCount": "عدد الغرف / المكاتب",
+  "seatsPerRoomInfo": "سعة الغرفة: حتى 6 كراسي",
+  "dailyTimeSlotsInfo": "5 مواعيد يومية ثابتة: 09:00، 11:00، 13:00، 15:00، 17:00",
+  "gpsCoordinates": "الموقع الجغرافي (GPS)",
+  "gpsAutoNotice": "يتم سحب الإحداثيات تلقائياً عبر GPS الجهاز ويُمنع الإدخال اليدوي",
+  "captureLocation": "التقاط موقع الـ GPS",
+  "fetchingLocation": "جارٍ سحب إحداثيات الموقع...",
+  "locationCapturedSuccess": "تم التقاط موقع الـ GPS بنجاح",
+  "locationError": "فشل سحب الموقع. يرجى تفعيل خدمة الـ GPS ومنح الصلاحية.",
+  "saveVenue": "حفظ مساحة العمل",
+  "venueAddedSuccess": "تم تسجيل مساحة العمل بنجاح!",
+  "noVenuesYet": "لا توجد مساحات عمل مسجلة حتى الآن.",
+  "addVenueHint": "اضغط على الزر أدناه لتسجيل أول مساحة عمل مشتركة لك.",
+  "bookedRooms": "الغرف والمواعيد المحجوزة",
+  "bookingDetails": "تفاصيل الحجز",
+  "roomNumber": "غرفة رقم #{number}",
+  "@roomNumber": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "seatsBooked": "{count} كراسي",
+  "@seatsBooked": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "customer": "العميل",
+  "date": "التاريخ",
+  "time": "الموعد",
+  "noBookingsYet": "لا توجد حجوزات مسجلة حتى الآن.",
+  "filterByVenue": "تصفية حسب مساحة العمل",
+  "allVenues": "كافة المساحات",
+  "realTimeNotifications": "إشعارات الحجز اللحظية",
+  "newBookingNotification": "تنبيه بحجز جديد!",
+  "newBookingMessage": "قام العميل {customer} بحجز غرفة #{room} في {venue} بتاريخ {date} الساعة {time}",
+  "@newBookingMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "noNotificationsYet": "لا توجد إشعارات واردة حتى الآن.",
+  "markAllAsRead": "تحديد الكل كمقروء",
+  "sendTestNotification": "إرسال إشعار تجريبي",
+  "testNotificationSent": "تم إرسال الإشعار التجريبي بنجاح!",
+  "cancel": "إلغاء",
+  "save": "حفظ",
+  "delete": "حذف",
+  "retry": "إعادة المحاولة",
+  "error": "حدث خطأ غير متوقع",
+  "lightMode": "الوضع الفاتح",
+  "darkMode": "الوضع الداكن",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "fieldRequired": "هذا الحقل مطلوب",
+  "minRoomsValidation": "يجب أن يحتوي المكان على غرفة واحدة على الأقل",
+  "pleaseSelectImage": "يرجى التقاط أو اختيار صورة لمساحة العمل",
+  "pleaseCaptureGps": "يرجى التقاط إحداثيات الموقع عبر الـ GPS قبل الحفظ",
+  "pleaseSelectCategory": "يرجى اختيار تصنيف مساحة العمل",
+  "confirmDeleteVenue": "هل أنت متأكد من رغبتك في حذف مساحة العمل هذه؟",
+  "editVenue": "تعديل مساحة العمل",
+  "saveChanges": "حفظ التعديلات",
+  "venueUpdatedSuccess": "تم حفظ التعديلات بنجاح!",
+  "edit": "تعديل",
+  "cancelled": "ملغي",
+  "confirmed": "مؤكد",
+  "status": "الحالة",
+  "close": "إغلاق",
+  "openInGoogleMaps": "فتح في خرائط جوجل",
+  "unableToOpenMaps": "تعذر فتح خرائط جوجل",
+  "imageLoadError": "تعذر تحميل الصورة المختارة",
+  "seatsPerRoom": "عدد الكراسي في الغرفة (حد أقصى 6)",
+  "defaultCustomerName": "عميل",
+  "notifBookingCreatedTitle": "حجز جديد",
+  "notifBookingCancelledTitle": "إلغاء حجز",
+  "notifBookingCancelledMessage": "قام {customer} بإلغاء حجز غرفة رقم #{room} في {venue} يوم {date} الساعة {time}",
+  "@notifBookingCancelledMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "notifBookingRescheduledTitle": "تعديل موعد الحجز",
+  "notifBookingRescheduledMessage": "قام {customer} بنقل حجز غرفة رقم #{room} في {venue} إلى {date} الساعة {time}",
+  "@notifBookingRescheduledMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "notifBookingRescheduledDetailMessage": "قام {customer} بنقل حجز غرفة رقم #{room} في {venue} إلى {date} الساعة {time} (الموعد السابق: {oldDate} {oldTime})",
+  "@notifBookingRescheduledDetailMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "date": { "type": "String" },
+      "time": { "type": "String" },
+      "oldDate": { "type": "String" },
+      "oldTime": { "type": "String" }
+    }
+  },
+  "notifSeatsUpdatedTitle": "تعديل مقاعد الحجز",
+  "notifSeatsUpdatedMessage": "قام {customer} بتعديل عدد مقاعد غرفة رقم #{room} في {venue}",
+  "@notifSeatsUpdatedMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" }
+    }
+  },
+  "notifSeatsUpdatedDetailMessage": "قام {customer} بتعديل عدد مقاعد غرفة رقم #{room} في {venue} من {oldSeats} إلى {newSeats}",
+  "@notifSeatsUpdatedDetailMessage": {
+    "placeholders": {
+      "customer": { "type": "String" },
+      "room": { "type": "int" },
+      "venue": { "type": "String" },
+      "oldSeats": { "type": "int" },
+      "newSeats": { "type": "int" }
+    }
+  },
+  "categoryAlreadyExists": "يوجد تصنيف بهذا الاسم بالفعل"
+}
