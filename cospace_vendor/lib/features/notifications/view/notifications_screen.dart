@@ -11,7 +11,6 @@ import 'package:cospace_vendor/shared/vendor_app_bar_actions.dart';
 import 'package:cospace_vendor/shared/app_shimmer.dart';
 import 'package:cospace_vendor/shared/empty_error_states.dart';
 
-/// Screen displaying the real-time stream of incoming booking alerts.
 class NotificationsScreen extends StatelessWidget {
   const NotificationsScreen({super.key});
 

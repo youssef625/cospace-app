@@ -200,7 +200,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                // Header Handle
                 Center(
                   child: Container(
                     width: 40.w,
@@ -213,7 +212,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
                   ),
                 ),
 
-                // Title
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -233,7 +231,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
                 ),
                 SizedBox(height: AppSizes.v12),
 
-                // Venue & Room Summary Card
                 Container(
                   padding: EdgeInsets.all(AppSizes.p12),
                   decoration: BoxDecoration(
@@ -275,7 +272,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
                 ),
                 SizedBox(height: AppSizes.v20),
 
-                // 1. Edit Seats Count
                 Text(
                   context.l10n.seatsGuestsLabel,
                   style: TextStyle(
@@ -318,7 +314,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
                 Divider(color: onSurface.withValues(alpha: 0.1)),
                 SizedBox(height: AppSizes.v12),
 
-                // 2. Reschedule Date & Time
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -421,7 +416,6 @@ class _EditBookingSheetState extends State<EditBookingSheet> {
 
                 SizedBox(height: AppSizes.v24),
 
-                // Save Button
                 ElevatedButton(
                   style: ElevatedButton.styleFrom(
                     padding: EdgeInsets.symmetric(vertical: 14.h),

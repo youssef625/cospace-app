@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-/// Centralized font sizes and text styles.
 abstract final class AppFonts {
   static const String fontFamily = 'Roboto';
 

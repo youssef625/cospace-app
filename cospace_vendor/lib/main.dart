@@ -10,10 +10,6 @@ import 'package:cospace_vendor/firebase_options.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-
-
-
-  // Initialize Firebase with platform-specific options
   try {
     await Firebase.initializeApp(
       options: DefaultFirebaseOptions.currentPlatform,
@@ -22,17 +18,14 @@ void main() async {
     developer.log('Firebase initialization note: $e');
   }
 
-  // Initialize local storage (SharedPreferences)
   await CacheHelper.init();
 
-  // Initialize Local Notifications service
   try {
     await NotificationService.instance.init();
   } catch (e) {
     developer.log('NotificationService initialization note: $e');
   }
 
-  // Lock orientation to portrait
   await SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
   ]);

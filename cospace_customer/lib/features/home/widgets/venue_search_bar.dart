@@ -3,7 +3,6 @@ import 'package:cospace_customer/core/constants/app_icons.dart';
 import 'package:cospace_customer/core/constants/app_sizes.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 
-/// Search bar for searching venues by name.
 class VenueSearchBar extends StatefulWidget {
   const VenueSearchBar({
     super.key,
@@ -31,7 +30,6 @@ class _VenueSearchBarState extends State<VenueSearchBar> {
   void didUpdateWidget(covariant VenueSearchBar oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.query != oldWidget.query && _controller.text != widget.query) {
-      // Clear visible field when external state resets searchQuery (e.g. selecting a category).
       _controller.value = TextEditingValue(
         text: widget.query,
         selection: TextSelection.collapsed(offset: widget.query.length),

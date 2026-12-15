@@ -6,14 +6,12 @@ import 'package:cospace_customer/core/utils/extensions/string_extensions.dart';
 import 'package:cospace_customer/features/auth/model/auth_failure.dart';
 import 'package:cospace_customer/features/auth/model/customer_user_model.dart';
 
-/// Repository handling all authentication operations for the customer.
 class AuthRepository {
   AuthRepository({FirebaseService? firebase})
       : _firebase = firebase ?? FirebaseService.instance;
 
   final FirebaseService _firebase;
 
-  /// Register a new customer account.
   Future<CustomerUserModel> register({
     required String fullName,
     required String email,
@@ -61,7 +59,6 @@ class AuthRepository {
     });
   }
 
-  /// Sign in an existing customer.
   Future<CustomerUserModel> login({
     required String email,
     required String password,
@@ -128,20 +125,16 @@ class AuthRepository {
     });
   }
 
-  /// Sign out the current customer and clear the secure session.
   Future<void> logout() async {
     if (_firebase.isInitialized) {
       try {
         await _firebase.auth.signOut();
       } on FirebaseAuthException {
-        // Local session is still cleared so the customer cannot stay signed in.
       }
     }
     await SecureStorageHelper.clearAll();
   }
 
-  /// Restore a customer from Firebase Auth, or from secure storage when Firebase
-  /// is not configured.
   Future<CustomerUserModel?> restoreSession() async {
     if (_firebase.isInitialized) {
       final current = _firebase.currentUser;

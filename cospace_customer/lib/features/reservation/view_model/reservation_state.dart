@@ -3,7 +3,6 @@ import 'package:cospace_customer/core/constants/app_constants.dart';
 import 'package:cospace_customer/core/utils/extensions/date_extensions.dart';
 import 'package:cospace_customer/features/reservation/model/booking_model.dart';
 
-/// One-shot result of a booking attempt, shown by the screen listener.
 enum BookingNotice {
   success,
   slotTaken,
@@ -14,7 +13,6 @@ enum BookingNotice {
   failed,
 }
 
-/// Reservation screen states.
 abstract class ReservationState extends Equatable {
   const ReservationState();
 
@@ -93,7 +91,6 @@ class ReservationSlotsLoaded extends ReservationState {
     );
   }
 
-  /// A slot is taken when this room is already booked on the selected date and not cancelled.
   bool isSlotBooked(int roomNumber, String timeSlot) {
     final date = selectedDate;
     if (date == null) return false;
@@ -106,14 +103,12 @@ class ReservationSlotsLoaded extends ReservationState {
     );
   }
 
-  /// Whether [timeSlot] on [selectedDate] is already in the past.
   bool isSlotPast(String timeSlot, {DateTime? now}) {
     final date = selectedDate;
     if (date == null) return false;
     return isTimeSlotInPast(date, timeSlot, now: now);
   }
 
-  /// Number of unreserved, upcoming time slots remaining for [roomNumber] on [selectedDate].
   int availableSlotsCount(int roomNumber, {DateTime? now}) {
     return AppConstants.dailyFixedTimeSlots
         .where(
@@ -123,7 +118,6 @@ class ReservationSlotsLoaded extends ReservationState {
         .length;
   }
 
-  /// Whether all remaining upcoming slots for [roomNumber] on [selectedDate] are booked.
   bool isRoomFullyBooked(int roomNumber, {DateTime? now}) {
     final upcoming = AppConstants.dailyFixedTimeSlots
         .where((slot) => !isSlotPast(slot, now: now))

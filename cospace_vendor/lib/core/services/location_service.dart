@@ -3,7 +3,6 @@ import 'package:flutter/foundation.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-/// Representation of GPS coordinates.
 class GpsCoordinates extends Equatable {
   final double latitude;
   final double longitude;
@@ -20,7 +19,6 @@ class GpsCoordinates extends Equatable {
   List<Object?> get props => [latitude, longitude];
 }
 
-/// Custom exceptions for location service.
 class LocationServiceDisabledException implements Exception {
   const LocationServiceDisabledException();
   @override
@@ -40,13 +38,10 @@ class LocationPermissionPermanentlyDeniedException implements Exception {
       'Location permissions are permanently denied. Please enable them from system settings.';
 }
 
-/// Service wrapping [Geolocator] to enforce automatic GPS capture
-/// and prevent manual coordinate entry.
 class LocationService {
   LocationService._();
   static final LocationService instance = LocationService._();
 
-  /// Requests permissions and fetches the current device coordinates.
   Future<GpsCoordinates> getCurrentLocation() async {
     final serviceEnabled = await Geolocator.isLocationServiceEnabled();
     if (!serviceEnabled) {
@@ -78,19 +73,16 @@ class LocationService {
     );
   }
 
-  /// Opens the device app settings page (no-op on Web).
   Future<bool> openAppSettings() {
     if (kIsWeb) return Future.value(false);
     return Geolocator.openAppSettings();
   }
 
-  /// Opens the location settings page (no-op on Web).
   Future<bool> openLocationSettings() {
     if (kIsWeb) return Future.value(false);
     return Geolocator.openLocationSettings();
   }
 
-  /// Builds the universal Google Maps URL for [lat], [lng].
   static Uri googleMapsUri(double lat, double lng) {
     return Uri.https(
       'www.google.com',
@@ -99,7 +91,6 @@ class LocationService {
     );
   }
 
-  /// Opens [lat], [lng] in Google Maps (new tab on Web, Maps app or browser on Android).
   Future<bool> openInGoogleMaps(double lat, double lng) async {
     final uri = googleMapsUri(lat, lng);
     try {

@@ -1,7 +1,6 @@
 import 'package:cospace_vendor/core/services/firebase_service.dart';
 import 'package:cospace_vendor/features/bookings/model/reservation_model.dart';
 
-/// Repository managing room reservations in Firestore.
 class BookingsRepository {
   final FirebaseService _firebaseService;
   final Map<String, String> _customerNameCache = {};
@@ -56,7 +55,6 @@ class BookingsRepository {
     }).toList();
   }
 
-  /// Real-time stream of all reservations, sorted descending by date & slot.
   Stream<List<ReservationModel>> getBookingsStream() {
     if (!_firebaseService.isInitialized) {
       return Stream.value(const []);
@@ -70,7 +68,6 @@ class BookingsRepository {
     });
   }
 
-  /// Real-time stream of reservations filtered by a specific venue.
   Stream<List<ReservationModel>> getBookingsByVenueStream(String venueId) {
     if (!_firebaseService.isInitialized) {
       return Stream.value(const []);

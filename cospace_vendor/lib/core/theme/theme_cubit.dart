@@ -3,7 +3,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:cospace_vendor/core/storage/cache_helper.dart';
 import 'package:cospace_vendor/core/storage/local_keys.dart';
 
-/// Manages the app's theme mode (Light / Dark) and persists the choice.
 class ThemeCubit extends Cubit<ThemeMode> {
   ThemeCubit() : super(_loadInitialTheme());
 
@@ -12,7 +11,6 @@ class ThemeCubit extends Cubit<ThemeMode> {
     return stored == 'dark' ? ThemeMode.dark : ThemeMode.light;
   }
 
-  /// Toggle between light and dark mode.
   void toggleTheme() {
     final newMode =
         state == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
@@ -23,6 +21,5 @@ class ThemeCubit extends Cubit<ThemeMode> {
     emit(newMode);
   }
 
-  /// Whether the current theme is dark.
   bool get isDark => state == ThemeMode.dark;
 }

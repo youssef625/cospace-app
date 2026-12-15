@@ -1,4 +1,3 @@
-/// Common Enums used in the Vendor App.
 enum LocationStatus {
   initial,
   fetching,

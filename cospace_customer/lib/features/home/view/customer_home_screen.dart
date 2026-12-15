@@ -15,7 +15,6 @@ import 'package:cospace_customer/features/reservation/view/my_bookings_screen.da
 import 'package:cospace_customer/shared/app_shimmer.dart';
 import 'package:cospace_customer/shared/empty_error_states.dart';
 
-/// Main home screen for customers to browse categories and search venues.
 class CustomerHomeScreen extends StatefulWidget {
   const CustomerHomeScreen({super.key});
 

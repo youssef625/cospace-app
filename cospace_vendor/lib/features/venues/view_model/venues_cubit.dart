@@ -5,7 +5,6 @@ import 'package:cospace_vendor/features/venues/model/venue_model.dart';
 import 'package:cospace_vendor/features/venues/model/venues_repository.dart';
 import 'package:cospace_vendor/features/venues/view_model/venues_state.dart';
 
-/// Cubit managing co-working space venues business logic and state.
 class VenuesCubit extends Cubit<VenuesState> {
   final VenuesRepository _repository;
   StreamSubscription? _venuesSubscription;
@@ -14,7 +13,6 @@ class VenuesCubit extends Cubit<VenuesState> {
       : _repository = repository ?? VenuesRepository(),
         super(const VenuesInitial());
 
-  /// Subscribes to real-time venues stream.
   void listenToVenues() {
     if (!isClosed) emit(const VenuesLoading());
     _venuesSubscription?.cancel();
@@ -30,13 +28,10 @@ class VenuesCubit extends Cubit<VenuesState> {
     );
   }
 
-  /// Adds a new venue. Rethrows on failure so forms stay open and display errors.
   Future<void> addVenue(VenueModel venue) async {
     await _repository.addVenue(venue);
   }
 
-  /// Partial Update: Compares old vs new values, computes delta (diff),
-  /// and sends ONLY modified fields to Firestore.
   Future<void> updateVenue({
     required VenueModel oldVenue,
     String? newName,
@@ -96,7 +91,6 @@ class VenuesCubit extends Cubit<VenuesState> {
     );
   }
 
-  /// Deletes a venue by ID. Rethrows on failure without clearing loaded state.
   Future<void> deleteVenue(String venueId) async {
     await _repository.deleteVenue(venueId);
   }

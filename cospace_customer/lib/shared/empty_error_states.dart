@@ -4,7 +4,6 @@ import 'package:cospace_customer/core/constants/app_sizes.dart';
 import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 
-/// Displays an empty-state placeholder (e.g. no search results).
 class EmptyStateWidget extends StatelessWidget {
   const EmptyStateWidget({super.key, required this.message, this.icon});
 
@@ -37,7 +36,6 @@ class EmptyStateWidget extends StatelessWidget {
   }
 }
 
-/// Displays an error-state placeholder with an optional retry button.
 class ErrorStateWidget extends StatelessWidget {
   const ErrorStateWidget({
     super.key,

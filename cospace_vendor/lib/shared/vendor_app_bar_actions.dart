@@ -5,7 +5,6 @@ import 'package:cospace_vendor/core/theme/theme_cubit.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/core/utils/locale_cubit.dart';
 
-/// Common actions (Theme toggle & Language toggle) for app bars across the Vendor App.
 class VendorAppBarActions extends StatelessWidget {
   const VendorAppBarActions({super.key});
 

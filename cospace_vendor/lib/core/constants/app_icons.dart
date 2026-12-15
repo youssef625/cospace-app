@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Centralized icon references used in the Vendor App.
 abstract final class AppIcons {
   static const IconData venues = Icons.business_outlined;
   static const IconData categories = Icons.category_outlined;

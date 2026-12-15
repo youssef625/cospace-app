@@ -2,14 +2,12 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:cospace_vendor/core/services/firebase_service.dart';
 import 'package:cospace_vendor/features/notifications/model/vendor_notification_model.dart';
 
-/// Repository managing real-time notifications dispatched by Customer App.
 class NotificationsRepository {
   final FirebaseService _firebaseService;
 
   NotificationsRepository({FirebaseService? firebaseService})
       : _firebaseService = firebaseService ?? FirebaseService.instance;
 
-  /// Stream of booking notifications with in-memory descending sorting.
   Stream<List<VendorNotificationModel>> getNotificationsStream() {
     if (!_firebaseService.isInitialized) {
       return Stream.value(const []);
@@ -30,7 +28,6 @@ class NotificationsRepository {
     });
   }
 
-  /// Creates a notification document (useful for testing and simulated bookings).
   Future<String> createNotification({
     required String venueId,
     required String venueName,
@@ -54,7 +51,6 @@ class NotificationsRepository {
     return docRef.id;
   }
 
-  /// Marks a notification as read.
   Future<void> markAsRead(String notificationId) async {
     if (!_firebaseService.isInitialized) return;
     try {
@@ -64,7 +60,6 @@ class NotificationsRepository {
     } catch (_) {}
   }
 
-  /// Marks all unread notifications as read in batches of up to 450 writes.
   Future<void> markAllAsRead() async {
     if (!_firebaseService.isInitialized) return;
     try {

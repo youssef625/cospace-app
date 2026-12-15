@@ -1,7 +1,6 @@
 import 'package:equatable/equatable.dart';
 import 'package:cospace_customer/core/constants/app_constants.dart';
 
-/// A co-working venue stored in the `venues` collection.
 class VenueModel extends Equatable {
   final String id;
   final String name;

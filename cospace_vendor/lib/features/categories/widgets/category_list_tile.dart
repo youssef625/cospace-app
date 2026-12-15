@@ -5,7 +5,6 @@ import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/categories/model/category_model.dart';
 
-/// List tile representing a workspace category with delete action.
 class CategoryListTile extends StatelessWidget {
   const CategoryListTile({
     super.key,

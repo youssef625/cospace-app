@@ -16,7 +16,6 @@ import 'package:cospace_customer/shared/custom_button.dart';
 
 import '../../../core/services/firebase_service.dart';
 
-/// Booking configuration screen (Figure 4).
 class RoomBookingScreen extends StatefulWidget {
   const RoomBookingScreen({
     super.key,
@@ -45,7 +44,6 @@ class _RoomBookingScreenState extends State<RoomBookingScreen> {
 
   @override
   void dispose() {
-    // Don't cancel here — the cubit lives above this screen.
     super.dispose();
   }
 
@@ -105,7 +103,6 @@ class _RoomBookingScreenState extends State<RoomBookingScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // ── Amount of Guests / Seats ──
                 Text(
                   context.l10n.amountOfGuests,
                   style: TextStyle(
@@ -124,7 +121,6 @@ class _RoomBookingScreenState extends State<RoomBookingScreen> {
                 ),
                 SizedBox(height: AppSizes.v24),
 
-                // ── Reservation Date ──
                 Text(
                   context.l10n.reservationDate,
                   style: TextStyle(
@@ -142,7 +138,6 @@ class _RoomBookingScreenState extends State<RoomBookingScreen> {
                 ),
                 SizedBox(height: AppSizes.v24),
 
-                // ── Available Time Slots ──
                 Text(
                   context.l10n.availableTimeSlots,
                   style: TextStyle(
@@ -160,7 +155,6 @@ class _RoomBookingScreenState extends State<RoomBookingScreen> {
                 ),
                 SizedBox(height: AppSizes.v32),
 
-                // ── Confirm Booking Button ──
                 CustomButton(
                   text: context.l10n.confirmBooking,
                   isLoading: loaded?.isSubmitting ?? false,

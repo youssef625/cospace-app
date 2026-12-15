@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Centralized color palette for Light & Dark themes.
-/// All colors used across the app MUST be referenced from here.
 abstract final class AppColors {
-  // ── Light Mode ──
   static const Color lightPrimary = Color(0xFF1A73E8);
   static const Color lightOnPrimary = Colors.white;
   static const Color lightBackground = Color(0xFFF8F9FA);
@@ -13,7 +10,6 @@ abstract final class AppColors {
   static const Color lightSurfaceContainerHighest = Color(0xFFE8EAED);
   static const Color lightError = Color(0xFFD93025);
 
-  // ── Dark Mode ──
   static const Color darkPrimary = Color(0xFF8AB4F8);
   static const Color darkOnPrimary = Color(0xFF1A1A2E);
   static const Color darkBackground = Color(0xFF121212);

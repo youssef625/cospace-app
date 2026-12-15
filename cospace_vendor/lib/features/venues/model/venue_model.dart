@@ -1,7 +1,6 @@
 import 'package:equatable/equatable.dart';
 import 'package:cospace_vendor/core/constants/app_constants.dart';
 
-/// A co-working space venue stored in the `venues` Firestore collection.
 class VenueModel extends Equatable {
   final String id;
   final String name;

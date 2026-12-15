@@ -12,7 +12,6 @@ import 'package:cospace_vendor/shared/vendor_app_bar_actions.dart';
 import 'package:cospace_vendor/shared/app_shimmer.dart';
 import 'package:cospace_vendor/shared/empty_error_states.dart';
 
-/// Screen where Vendor manages workspace categories (View, Add, Delete).
 class CategoriesScreen extends StatelessWidget {
   const CategoriesScreen({super.key});
 

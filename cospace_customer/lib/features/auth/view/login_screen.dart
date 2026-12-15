@@ -9,7 +9,6 @@ import 'package:cospace_customer/features/auth/view_model/auth_state.dart';
 import 'package:cospace_customer/features/auth/widgets/auth_form_fields.dart';
 import 'package:cospace_customer/shared/custom_button.dart';
 
-/// Login screen for existing customers.
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 

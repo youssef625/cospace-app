@@ -9,7 +9,6 @@ import 'package:cospace_customer/features/home/model/venue_model.dart';
 import 'package:cospace_customer/features/home/widgets/venue_image.dart';
 import 'package:cospace_customer/features/reservation/view/venue_details_screen.dart';
 
-/// Card displaying a venue summary in the home list.
 class CustomerVenueCard extends StatelessWidget {
   const CustomerVenueCard({super.key, required this.venue});
 
@@ -42,7 +41,6 @@ class CustomerVenueCard extends StatelessWidget {
         ),
         child: Row(
           children: [
-            // Venue Image
             VenueImage(
               imageUrl: venue.imageUrl,
               width: 100.w,
@@ -52,7 +50,6 @@ class CustomerVenueCard extends StatelessWidget {
               ),
             ),
             SizedBox(width: AppSizes.p12),
-            // Venue Info
             Expanded(
               child: Padding(
                 padding: EdgeInsetsDirectional.symmetric(

@@ -2,7 +2,6 @@ import 'package:cospace_customer/core/services/firebase_service.dart';
 import 'package:cospace_customer/features/home/model/category_model.dart';
 import 'package:cospace_customer/features/home/model/venue_model.dart';
 
-/// Loads categories and venues shared with the Vendor app.
 class HomeRepository {
   HomeRepository({FirebaseService? firebase})
       : _firebase = firebase ?? FirebaseService.instance;

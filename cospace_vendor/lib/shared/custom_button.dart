@@ -3,7 +3,6 @@ import 'package:cospace_vendor/core/constants/app_fonts.dart';
 import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 
-/// Reusable primary action button.
 class CustomButton extends StatelessWidget {
   const CustomButton({
     super.key,

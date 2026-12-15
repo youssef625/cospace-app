@@ -5,7 +5,6 @@ import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/bookings/model/reservation_model.dart';
 
-/// Card displaying details of a customer's room reservation.
 class BookingCardWidget extends StatelessWidget {
   const BookingCardWidget({
     super.key,

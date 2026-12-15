@@ -66,17 +66,14 @@ void main() {
       expect(loaded.isSlotPast('09:00', now: morningNow), true);
       expect(loaded.isSlotPast('11:00', now: morningNow), false);
 
-      // Past slot 09:00 cannot be selected
       cubit.selectTimeSlot('09:00');
       loaded = cubit.state as ReservationSlotsLoaded;
       expect(loaded.selectedTimeSlot, isNull);
 
-      // Upcoming slot 11:00 can be selected
       cubit.selectTimeSlot('11:00');
       loaded = cubit.state as ReservationSlotsLoaded;
       expect(loaded.selectedTimeSlot, '11:00');
 
-      // Another customer books 11:00 in real time -> selectedTimeSlot clears!
       repository.controller.add([
         const BookingModel(
           id: 'b1',
@@ -89,7 +86,6 @@ void main() {
           timeSlot: '11:00',
           status: 'confirmed',
         ),
-        // Cancelled booking must NOT count as taken
         const BookingModel(
           id: 'b2',
           venueId: 'venue_test',
@@ -108,7 +104,6 @@ void main() {
       expect(loaded.selectedTimeSlot, isNull);
       expect(loaded.availableSlotsCount(1, now: morningNow), 3);
 
-      // Book all remaining upcoming slots in Room 2 -> isRoomFullyBooked(2) == true
       repository.controller.add(
         AppConstants.dailyFixedTimeSlots
             .map(
@@ -144,7 +139,6 @@ void main() {
       expect(loaded.selectedDate, '2026-12-13');
       expect(loaded.isSlotPast('09:00', now: eveningNow), false);
 
-      // Switching back to today disables all 5 past slots & never marks rooms red Booked
       eveningCubit.selectDate('2026-12-12');
       loaded = eveningCubit.state as ReservationSlotsLoaded;
       expect(loaded.isSlotPast('09:00', now: eveningNow), true);

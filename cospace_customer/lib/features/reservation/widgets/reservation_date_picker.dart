@@ -4,7 +4,6 @@ import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_customer/core/utils/extensions/date_extensions.dart';
 
-/// Date picker pill matching Figure 4 (elevated white rounded pill, e.g. `June, 9th`).
 class ReservationDatePicker extends StatelessWidget {
   const ReservationDatePicker({
     super.key,
@@ -57,7 +56,6 @@ class ReservationDatePicker extends StatelessWidget {
     'December',
   ];
 
-  /// Formats `yyyy-MM-dd` as `June, 9th` in English or localized month/day otherwise.
   static String formatDate(String yyyyMmDd, String locale) {
     try {
       final dt = DateTime.parse(yyyyMmDd);

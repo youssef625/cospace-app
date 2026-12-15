@@ -1,6 +1,5 @@
 import 'package:equatable/equatable.dart';
 
-/// A workspace category stored in the `categories` collection.
 class CategoryModel extends Equatable {
   final String id;
   final String name;

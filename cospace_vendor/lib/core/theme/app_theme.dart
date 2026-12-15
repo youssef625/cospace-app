@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cospace_vendor/core/constants/app_colors.dart';
 
-/// Defines Light & Dark [ThemeData] for the entire Vendor App.
 abstract final class AppTheme {
-  // ── Light Theme ──
   static ThemeData get lightTheme => ThemeData(
         useMaterial3: true,
         brightness: Brightness.light,
@@ -39,7 +37,6 @@ abstract final class AppTheme {
         ),
       );
 
-  // ── Dark Theme ──
   static ThemeData get darkTheme => ThemeData(
         useMaterial3: true,
         brightness: Brightness.dark,

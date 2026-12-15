@@ -1,6 +1,5 @@
 import 'package:equatable/equatable.dart';
 
-/// Workspace category model stored in the `categories` Firestore collection.
 class CategoryModel extends Equatable {
   final String id;
   final String name;

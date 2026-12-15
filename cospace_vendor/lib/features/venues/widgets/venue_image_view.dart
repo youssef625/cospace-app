@@ -6,7 +6,6 @@ import 'package:cospace_vendor/core/constants/app_icons.dart';
 import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 
-/// Renders a venue photo from an HTTP URL, Base64 data URI, or legacy local file path.
 class VenueImageView extends StatefulWidget {
   const VenueImageView({
     super.key,

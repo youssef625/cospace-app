@@ -5,7 +5,6 @@ import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/notifications/model/vendor_notification_model.dart';
 
-/// Card presenting a real-time booking notification.
 class NotificationCard extends StatelessWidget {
   const NotificationCard({
     super.key,

@@ -13,8 +13,6 @@ import 'package:cospace_vendor/features/notifications/view_model/notifications_c
 import 'package:cospace_vendor/features/notifications/view_model/notifications_state.dart';
 import 'package:cospace_vendor/features/venues/view/venues_list_screen.dart';
 
-/// Main navigation shell hosting the 4 core tabs of the Vendor App.
-/// Since authentication is not required for vendors, this is the root screen.
 class VendorMainScreen extends StatefulWidget {
   const VendorMainScreen({super.key});
 

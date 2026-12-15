@@ -2,14 +2,11 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Wrapper around [FlutterSecureStorage] for sensitive session data
-/// such as user tokens and IDs.
 class SecureStorageHelper {
   SecureStorageHelper._();
   static const FlutterSecureStorage _storage = FlutterSecureStorage();
   static const String _webFallbackPrefix = '_sec_';
 
-  /// Write a value securely.
   static Future<void> write({
     required String key,
     required String value,
@@ -23,7 +20,6 @@ class SecureStorageHelper {
     }
   }
 
-  /// Read a secure value.
   static Future<String?> read({required String key}) async {
     try {
       final value = await _storage.read(key: key);
@@ -35,7 +31,6 @@ class SecureStorageHelper {
     return prefs.getString('$_webFallbackPrefix$key');
   }
 
-  /// Delete a specific key.
   static Future<void> delete({required String key}) async {
     try {
       await _storage.delete(key: key);
@@ -48,7 +43,6 @@ class SecureStorageHelper {
     }
   }
 
-  /// Clear all secure storage.
   static Future<void> clearAll() async {
     try {
       await _storage.deleteAll();

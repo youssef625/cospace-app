@@ -18,7 +18,6 @@ import 'package:cospace_customer/features/reservation/widgets/realtime_time_slot
 import 'package:cospace_customer/features/reservation/widgets/reservation_date_picker.dart';
 import 'package:cospace_customer/shared/custom_button.dart';
 
-/// Venue details plus the live booking form (room map, seats, date, slots).
 class VenueDetailsScreen extends StatefulWidget {
   const VenueDetailsScreen({super.key, required this.venue});
 

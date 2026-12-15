@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Centralized icon references used in the Customer App.
 abstract final class AppIcons {
   static const IconData home = Icons.home_outlined;
   static const IconData search = Icons.search;

@@ -15,7 +15,6 @@ import 'package:cospace_vendor/shared/vendor_app_bar_actions.dart';
 import 'package:cospace_vendor/shared/app_shimmer.dart';
 import 'package:cospace_vendor/shared/empty_error_states.dart';
 
-/// Screen listing all workspace venues registered by the vendor.
 class VenuesListScreen extends StatelessWidget {
   const VenuesListScreen({super.key});
 

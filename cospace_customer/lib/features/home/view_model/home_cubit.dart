@@ -5,7 +5,6 @@ import 'package:cospace_customer/features/home/model/home_repository.dart';
 import 'package:cospace_customer/features/home/model/venue_model.dart';
 import 'package:cospace_customer/features/home/view_model/home_state.dart';
 
-/// Cubit managing home screen state: categories and venues.
 class HomeCubit extends Cubit<HomeState> {
   HomeCubit({HomeRepository? homeRepository})
       : _homeRepository = homeRepository ?? HomeRepository(),
@@ -102,7 +101,6 @@ class HomeCubit extends Cubit<HomeState> {
     _emitFiltered();
   }
 
-  /// Clears cached filters, categories, venues, and stream subscriptions.
   Future<void> reset() async {
     await _categoriesSub?.cancel();
     await _venuesSub?.cancel();

@@ -1,6 +1,5 @@
 import 'package:equatable/equatable.dart';
 
-/// Data model representing a customer user.
 class CustomerUserModel extends Equatable {
   final String uid;
   final String fullName;

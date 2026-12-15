@@ -3,7 +3,6 @@ import 'package:shimmer/shimmer.dart';
 import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 
-/// Reusable shimmer/skeleton loading widget.
 class AppShimmer extends StatelessWidget {
   const AppShimmer({
     super.key,

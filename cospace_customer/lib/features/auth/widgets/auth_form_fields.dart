@@ -5,7 +5,6 @@ import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_customer/core/utils/extensions/string_extensions.dart';
 import 'package:cospace_customer/shared/custom_text_field.dart';
 
-/// Reusable form fields for login and register screens.
 class AuthFormFields extends StatefulWidget {
   const AuthFormFields({
     super.key,

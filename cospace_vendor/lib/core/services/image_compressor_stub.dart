@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-/// Native platforms rely on ImagePicker's built-in resize/compression.
 Future<String> compressImageToDataUri(
   Uint8List bytes, {
   String mimeType = 'image/jpeg',

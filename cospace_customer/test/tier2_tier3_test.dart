@@ -97,7 +97,6 @@ void main() {
       expect(cubit.state.actionStatus, BookingActionStatus.failure);
       expect(cubit.state.notice, CustomerBookingNotice.slotAlreadyBooked);
 
-      // Next stream snapshot must clear transient notice so SnackBars don't repeat
       repository.controller.add([sampleBooking]);
       await Future<void>.delayed(Duration.zero);
       expect(cubit.state.notice, isNull);
@@ -159,7 +158,6 @@ void main() {
       );
 
       await repo.cancelBooking(booking.uniqueSlotLockId);
-      // Should succeed now that the slot is cancelled
       await repo.bookRoomInRealTime(
         booking.copyWith(customerId: 'cust_2'),
       );

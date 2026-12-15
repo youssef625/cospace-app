@@ -4,7 +4,6 @@ import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_customer/features/reservation/view_model/reservation_state.dart';
 
-/// Fixed daily slots. Slots already booked or in the past are disabled.
 class RealtimeTimeSlotsWrap extends StatelessWidget {
   const RealtimeTimeSlotsWrap({
     super.key,

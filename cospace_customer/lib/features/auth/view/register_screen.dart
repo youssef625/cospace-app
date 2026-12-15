@@ -8,7 +8,6 @@ import 'package:cospace_customer/features/auth/view_model/auth_state.dart';
 import 'package:cospace_customer/features/auth/widgets/auth_form_fields.dart';
 import 'package:cospace_customer/shared/custom_button.dart';
 
-/// Registration screen for new customers.
 class RegisterScreen extends StatefulWidget {
   const RegisterScreen({super.key});
 

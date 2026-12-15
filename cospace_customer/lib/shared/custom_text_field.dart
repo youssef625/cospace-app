@@ -3,7 +3,6 @@ import 'package:cospace_customer/core/constants/app_sizes.dart';
 import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 
-/// Reusable text input field with consistent styling.
 class CustomTextField extends StatelessWidget {
   const CustomTextField({
     super.key,

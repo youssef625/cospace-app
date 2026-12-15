@@ -1,19 +1,13 @@
 import 'package:intl/intl.dart';
 
-/// Date formatting extensions.
 extension DateExtensions on DateTime {
-  /// Formats as `YYYY-MM-DD` for Firestore storage.
   String toFirestoreDate() => DateFormat('yyyy-MM-dd').format(this);
 
-  /// Formats as a readable date like `June, 9th`.
   String toReadableDate() => DateFormat('MMMM, d').format(this);
 
-  /// Formats as `dd/MM/yyyy` for display.
   String toDisplayDate() => DateFormat('dd/MM/yyyy').format(this);
 }
 
-/// Returns true if the given [yyyyMmDd] + [timeSlot] (`HH:mm`) is already
-/// at or before [now] (defaults to `DateTime.now()`).
 bool isTimeSlotInPast(
   String yyyyMmDd,
   String timeSlot, {
@@ -31,8 +25,6 @@ bool isTimeSlotInPast(
   return !slotStart.isAfter(current);
 }
 
-/// Returns today's `yyyy-MM-dd` if at least one slot in [dailySlots] is still
-/// upcoming today; otherwise returns tomorrow's `yyyy-MM-dd`.
 String defaultBookableDate(
   List<String> dailySlots, {
   DateTime? now,

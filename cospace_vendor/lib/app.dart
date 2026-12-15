@@ -13,7 +13,6 @@ import 'package:cospace_vendor/features/notifications/view_model/notifications_c
 import 'package:cospace_vendor/features/venues/view_model/venues_cubit.dart';
 import 'package:cospace_vendor/l10n/app_localizations.dart';
 
-/// Root widget of the Co-Working Space Vendor App.
 class CoSpaceVendorApp extends StatelessWidget {
   const CoSpaceVendorApp({super.key});
 
@@ -48,18 +47,15 @@ class CoSpaceVendorApp extends StatelessWidget {
                     debugShowCheckedModeBanner: false,
                     title: 'CoSpace Vendor',
 
-                    // ── Theme ──
                     theme: AppTheme.lightTheme,
                     darkTheme: AppTheme.darkTheme,
                     themeMode: themeMode,
 
-                    // ── Localization ──
                     locale: locale,
                     supportedLocales: AppLocalizations.supportedLocales,
                     localizationsDelegates:
                         AppLocalizations.localizationsDelegates,
 
-                    // ── Lock text scaling ──
                     builder: (context, child) {
                       return MediaQuery(
                         data: MediaQuery.of(context).copyWith(
@@ -69,7 +65,6 @@ class CoSpaceVendorApp extends StatelessWidget {
                       );
                     },
 
-                    // ── Vendor App has NO authentication: direct entry ──
                     home: const VendorMainScreen(),
                   );
                 },

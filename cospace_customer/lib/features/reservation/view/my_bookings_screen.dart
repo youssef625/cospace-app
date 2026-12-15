@@ -172,7 +172,6 @@ class _MyBookingsView extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Header Row: Venue Name & Status Chip
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -216,7 +215,6 @@ class _MyBookingsView extends StatelessWidget {
                       ),
                       SizedBox(height: AppSizes.v8),
 
-                      // Details: Room, Seats, Date, Time Slot
                       Wrap(
                         spacing: 12.w,
                         runSpacing: 6.h,

@@ -7,7 +7,6 @@ import 'package:cospace_vendor/core/services/image_picker_service.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/venues/widgets/venue_image_view.dart';
 
-/// Reusable widget allowing the vendor to pick a venue image via Camera or Gallery.
 class VenueImagePickerWidget extends StatefulWidget {
   const VenueImagePickerWidget({
     super.key,

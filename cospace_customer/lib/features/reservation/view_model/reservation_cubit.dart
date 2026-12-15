@@ -7,7 +7,6 @@ import 'package:cospace_customer/features/reservation/model/booking_model.dart';
 import 'package:cospace_customer/features/reservation/model/reservation_repository.dart';
 import 'package:cospace_customer/features/reservation/view_model/reservation_state.dart';
 
-/// Cubit for room selection and real-time slot booking.
 class ReservationCubit extends Cubit<ReservationState> {
   ReservationCubit({
     ReservationRepository? reservationRepository,
@@ -24,7 +23,6 @@ class ReservationCubit extends Cubit<ReservationState> {
   final DateTime Function() _now;
   StreamSubscription<List<BookingModel>>? _bookingSubscription;
 
-  /// Starts a booking session and listens to this venue's bookings.
   void startBooking({
     required String venueId,
     int roomsCount = 1,
@@ -170,7 +168,6 @@ class ReservationCubit extends Cubit<ReservationState> {
         ),
       );
 
-      // Dispatch booking notification to vendor app in real-time
       await _notificationDispatcher.dispatchBookingNotification(
         venueId: venueId,
         venueName: venueName,

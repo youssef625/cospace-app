@@ -1,6 +1,5 @@
 import 'package:equatable/equatable.dart';
 
-/// A room booking stored in the `bookings` collection.
 class BookingModel extends Equatable {
   final String id;
   final String venueId;
@@ -58,7 +57,6 @@ class BookingModel extends Equatable {
     );
   }
 
-  /// Document id that locks one room to one date and time slot.
   String get uniqueSlotLockId => '${venueId}_room${roomNumber}_${date}_$timeSlot';
 
   factory BookingModel.fromJson(Map<String, dynamic> json) {

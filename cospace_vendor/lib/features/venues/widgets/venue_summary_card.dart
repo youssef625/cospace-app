@@ -7,7 +7,6 @@ import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/venues/model/venue_model.dart';
 import 'package:cospace_vendor/features/venues/widgets/venue_image_view.dart';
 
-/// Card displaying venue summary in the venues list.
 class VenueSummaryCard extends StatelessWidget {
   final VenueModel venue;
   final String? categoryName;
@@ -35,7 +34,6 @@ class VenueSummaryCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Venue Image
           SizedBox(
             height: 160,
             width: double.infinity,

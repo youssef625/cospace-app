@@ -1,4 +1,3 @@
-/// Reasons an authentication attempt can fail.
 enum AuthFailureCode {
   invalidEmail,
   weakPassword,
@@ -37,7 +36,6 @@ enum AuthFailureCode {
   }
 }
 
-/// Thrown by [AuthRepository] when credentials or Firebase reject a request.
 class AuthFailure implements Exception {
   const AuthFailure(this.code);
 

@@ -87,7 +87,6 @@ void main() {
 
       repository.categoriesController.add([cat1, cat2]);
       await Future<void>.delayed(Duration.zero);
-      // Still waiting for venues stream before emitting HomeLoaded
       expect(cubit.state, isA<HomeLoading>());
 
       repository.venuesController.add([venue1, venue2]);
@@ -98,7 +97,6 @@ void main() {
       expect(loaded.selectedCategoryId, isNull);
       expect(loaded.venues, [venue1, venue2]);
 
-      // Vendor adds venue3 -> customer stream emits automatically
       repository.venuesController.add([venue1, venue2, venue3]);
       await Future<void>.delayed(Duration.zero);
 
@@ -119,21 +117,18 @@ void main() {
       expect(loaded.venues, [venue2]);
       expect(loaded.searchQuery, '');
 
-      // Search across all categories and reset category chip to All (null)
       await cubit.searchVenuesByName('focus');
       loaded = cubit.state as HomeLoaded;
       expect(loaded.searchQuery, 'focus');
       expect(loaded.selectedCategoryId, isNull);
       expect(loaded.venues, [venue1]);
 
-      // Clearing search shows all venues cleanly since category was reset to All
       await cubit.searchVenuesByName('');
       loaded = cubit.state as HomeLoaded;
       expect(loaded.searchQuery, '');
       expect(loaded.selectedCategoryId, isNull);
       expect(loaded.venues, [venue1, venue2, venue3]);
 
-      // Selecting a category clears searchQuery and filters by category
       await cubit.searchVenuesByName('focus');
       await cubit.selectCategory('cat_2');
       loaded = cubit.state as HomeLoaded;
@@ -141,7 +136,6 @@ void main() {
       expect(loaded.searchQuery, '');
       expect(loaded.venues, [venue2]);
 
-      // Selecting All (null) shows all venues again
       await cubit.selectCategory(null);
       loaded = cubit.state as HomeLoaded;
       expect(loaded.selectedCategoryId, isNull);
@@ -183,11 +177,9 @@ void main() {
       expect(loaded.searchQuery, 'Focus');
       expect(loaded.venues, [venue1]);
 
-      // Reset clears filters and emits HomeInitial
       await cubit.reset();
       expect(cubit.state, isA<HomeInitial>());
 
-      // Next session loadCategories starts with empty query & null category
       await cubit.loadCategories();
       repository.categoriesController.add([cat1, cat2]);
       repository.venuesController.add([venue1, venue2, venue3]);

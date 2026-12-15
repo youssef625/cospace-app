@@ -1,7 +1,6 @@
 import 'package:cospace_customer/features/auth/model/auth_failure.dart';
 import 'package:cospace_customer/l10n/app_localizations.dart';
 
-/// Maps an authentication failure to the current locale.
 String authFailureMessage(AppLocalizations l10n, AuthFailureCode code) {
   switch (code) {
     case AuthFailureCode.invalidEmail:

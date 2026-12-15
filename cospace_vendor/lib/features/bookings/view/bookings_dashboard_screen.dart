@@ -14,7 +14,6 @@ import 'package:cospace_vendor/shared/vendor_app_bar_actions.dart';
 import 'package:cospace_vendor/shared/app_shimmer.dart';
 import 'package:cospace_vendor/shared/empty_error_states.dart';
 
-/// Screen displaying the live reservations and booked rooms across venues.
 class BookingsDashboardScreen extends StatelessWidget {
   const BookingsDashboardScreen({super.key});
 
@@ -35,7 +34,6 @@ class BookingsDashboardScreen extends StatelessWidget {
       ),
       body: Column(
         children: [
-          // Filter by venue chips / dropdown
           _buildVenueFilterHeader(context),
           Expanded(
             child: BlocBuilder<BookingsCubit, BookingsState>(

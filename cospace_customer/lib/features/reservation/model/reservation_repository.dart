@@ -4,12 +4,10 @@ import 'package:cospace_customer/core/services/firebase_service.dart';
 import 'package:cospace_customer/core/utils/extensions/date_extensions.dart';
 import 'package:cospace_customer/features/reservation/model/booking_model.dart';
 
-/// Thrown when the same room, date, and time slot is already booked.
 class SlotAlreadyBookedException implements Exception {
   const SlotAlreadyBookedException();
 }
 
-/// Reads and writes the shared `bookings` collection.
 class ReservationRepository {
   ReservationRepository({FirebaseService? firebase})
       : _firebase = firebase ?? FirebaseService.instance;
@@ -17,7 +15,6 @@ class ReservationRepository {
   final FirebaseService _firebase;
   static final List<BookingModel> _localBookings = [];
 
-  /// Books a room with a transaction so two customers cannot take the same slot.
   Future<void> bookRoomInRealTime(BookingModel booking) async {
     if (booking.customerId.isEmpty) {
       throw ArgumentError('Customer must be logged in.');
@@ -86,7 +83,6 @@ class ReservationRepository {
     });
   }
 
-  /// Live bookings for one venue. Date and room are filtered by the cubit.
   Stream<List<BookingModel>> watchVenueBookings({required String venueId}) {
     if (!_firebase.isInitialized) {
       final matches =
@@ -106,7 +102,6 @@ class ReservationRepository {
         );
   }
 
-  /// Live bookings for a specific customer, sorted descending by creation time.
   Stream<List<BookingModel>> watchCustomerBookings({required String customerId}) {
     if (!_firebase.isInitialized) {
       final matches = _localBookings
@@ -136,7 +131,6 @@ class ReservationRepository {
     });
   }
 
-  /// Cancels a booking using a Partial Update inside a transaction with ownership checks.
   Future<void> cancelBooking(String bookingId) async {
     if (!_firebase.isInitialized) {
       final index = _localBookings
@@ -164,7 +158,6 @@ class ReservationRepository {
         throw StateError('Booking is already cancelled.');
       }
 
-      // Partial Update: sends only status & cancelledAt timestamp
       transaction.update(docRef, {
         'status': 'cancelled',
         'cancelledAt': FieldValue.serverTimestamp(),
@@ -172,7 +165,6 @@ class ReservationRepository {
     });
   }
 
-  /// Updates booking seats using a Partial Update inside a transaction with ownership checks.
   Future<void> updateBookingSeats({
     required String bookingId,
     required int newSeatsCount,
@@ -208,7 +200,6 @@ class ReservationRepository {
         throw StateError('Cannot update a cancelled booking.');
       }
 
-      // Partial Update: sends only seatsCount & updatedAt timestamp
       transaction.update(docRef, {
         'seatsCount': newSeatsCount,
         'updatedAt': FieldValue.serverTimestamp(),
@@ -216,7 +207,6 @@ class ReservationRepository {
     });
   }
 
-  /// Reschedules a booking atomically to a new date/time slot.
   Future<void> rescheduleBooking({
     required BookingModel oldBooking,
     required String newDate,
@@ -274,7 +264,6 @@ class ReservationRepository {
     final currentUid = _firebase.currentUser?.uid;
 
     await _firebase.firestore.runTransaction((transaction) async {
-      // Perform all reads before any writes
       final oldSnapshot = await transaction.get(oldDocRef);
       final newSnapshot = oldDocRef.path == newDocRef.path
           ? oldSnapshot

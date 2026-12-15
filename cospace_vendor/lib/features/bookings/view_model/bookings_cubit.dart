@@ -4,7 +4,6 @@ import 'package:cospace_vendor/features/bookings/model/bookings_repository.dart'
 import 'package:cospace_vendor/features/bookings/model/reservation_model.dart';
 import 'package:cospace_vendor/features/bookings/view_model/bookings_state.dart';
 
-/// Cubit managing real-time booked rooms and time slots.
 class BookingsCubit extends Cubit<BookingsState> {
   final BookingsRepository _repository;
   StreamSubscription? _bookingsSubscription;
@@ -15,7 +14,6 @@ class BookingsCubit extends Cubit<BookingsState> {
       : _repository = repository ?? BookingsRepository(),
         super(const BookingsInitial());
 
-  /// Subscribes to the real-time reservations stream.
   void listenToBookings() {
     emit(const BookingsLoading());
     _bookingsSubscription?.cancel();
@@ -30,7 +28,6 @@ class BookingsCubit extends Cubit<BookingsState> {
     );
   }
 
-  /// Filters reservations by a chosen venue ID (or null for all).
   void filterByVenue(String? venueId) {
     _currentVenueFilter = venueId;
     _applyFilterAndEmit();

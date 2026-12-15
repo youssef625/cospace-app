@@ -3,7 +3,6 @@ import 'package:cospace_customer/features/auth/model/auth_failure.dart';
 import 'package:cospace_customer/features/auth/model/auth_repository.dart';
 import 'package:cospace_customer/features/auth/view_model/auth_state.dart';
 
-/// Cubit managing authentication state for the customer.
 class AuthCubit extends Cubit<AuthState> {
   AuthCubit({AuthRepository? authRepository})
       : _authRepository = authRepository ?? AuthRepository(),
@@ -11,7 +10,6 @@ class AuthCubit extends Cubit<AuthState> {
 
   final AuthRepository _authRepository;
 
-  /// Register a new customer.
   Future<void> register({
     required String fullName,
     required String email,
@@ -32,7 +30,6 @@ class AuthCubit extends Cubit<AuthState> {
     }
   }
 
-  /// Login an existing customer.
   Future<void> login({
     required String email,
     required String password,
@@ -49,14 +46,12 @@ class AuthCubit extends Cubit<AuthState> {
     }
   }
 
-  /// Logout the current customer.
   Future<void> logout() async {
     if (!isClosed) emit(const AuthLoading());
     await _authRepository.logout();
     if (!isClosed) emit(const AuthUnauthenticated());
   }
 
-  /// Restore a saved session when the app starts.
   Future<void> checkAuthStatus() async {
     if (!isClosed) emit(const AuthChecking());
     try {

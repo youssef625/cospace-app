@@ -4,7 +4,6 @@ import 'dart:math' as math;
 import 'dart:typed_data';
 import 'package:web/web.dart' as web;
 
-/// Compresses picked image bytes on Flutter Web using an offscreen HTML canvas.
 Future<String> compressImageToDataUri(
   Uint8List bytes, {
   String mimeType = 'image/jpeg',

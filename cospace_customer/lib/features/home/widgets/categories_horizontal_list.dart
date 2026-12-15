@@ -4,7 +4,6 @@ import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_customer/features/home/model/category_model.dart';
 
-/// Horizontal scrollable list of workspace categories with an "All" option.
 class CategoriesHorizontalList extends StatelessWidget {
   const CategoriesHorizontalList({
     super.key,

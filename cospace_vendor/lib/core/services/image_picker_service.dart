@@ -2,14 +2,12 @@ import 'package:image_picker/image_picker.dart';
 import 'package:cospace_vendor/core/constants/app_enums.dart';
 import 'package:cospace_vendor/core/services/image_compressor.dart';
 
-/// Service wrapping [ImagePicker] for camera and gallery acquisition.
 class ImagePickerService {
   ImagePickerService._();
   static final ImagePickerService instance = ImagePickerService._();
 
   final ImagePicker _picker = ImagePicker();
 
-  /// Picks an image from the specified [source] and encodes it as a JPEG Base64 data URI.
   Future<String?> pickImage({required ImageSourceType source}) async {
     final imageSource = source == ImageSourceType.camera
         ? ImageSource.camera

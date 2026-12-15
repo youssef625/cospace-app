@@ -3,7 +3,6 @@ import 'package:cospace_customer/core/constants/app_constants.dart';
 import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 
-/// Guest/seat counter widget with [count +] pill and [-] button (Figure 4).
 class GuestsSeatCounter extends StatelessWidget {
   const GuestsSeatCounter({
     super.key,
@@ -29,7 +28,6 @@ class GuestsSeatCounter extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        // Pill with count and '+' (matching Figure 4)
         GestureDetector(
           onTap: isMax ? null : onIncrement,
           child: AnimatedContainer(
@@ -72,7 +70,6 @@ class GuestsSeatCounter extends StatelessWidget {
 
         const SizedBox(width: 14),
 
-        // Circular '-' button (matching Figure 4)
         GestureDetector(
           onTap: isMin ? null : onDecrement,
           child: AnimatedContainer(

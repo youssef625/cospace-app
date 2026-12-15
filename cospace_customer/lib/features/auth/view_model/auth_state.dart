@@ -2,7 +2,6 @@ import 'package:equatable/equatable.dart';
 import 'package:cospace_customer/features/auth/model/auth_failure.dart';
 import 'package:cospace_customer/features/auth/model/customer_user_model.dart';
 
-/// Authentication states.
 abstract class AuthState extends Equatable {
   const AuthState();
 

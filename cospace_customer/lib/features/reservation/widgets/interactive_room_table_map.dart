@@ -3,8 +3,6 @@ import 'package:cospace_customer/core/constants/app_fonts.dart';
 import 'package:cospace_customer/core/constants/app_sizes.dart';
 import 'package:cospace_customer/core/utils/extensions/context_extensions.dart';
 
-/// Compact floor-plan room map (Figure 3). Each tile shows a table with 6 chairs
-/// and indicates when a room is fully booked for the selected date.
 class InteractiveRoomTableMap extends StatelessWidget {
   const InteractiveRoomTableMap({
     super.key,

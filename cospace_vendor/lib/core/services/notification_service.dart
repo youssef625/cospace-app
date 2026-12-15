@@ -1,7 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
-/// Service managing local push notifications when a customer books a room.
 class NotificationService {
   NotificationService._();
   static final NotificationService instance = NotificationService._();
@@ -16,7 +15,6 @@ class NotificationService {
   static const String channelDescription =
       'Real-time notifications when a customer reserves a meeting room';
 
-  /// Initializes the local notification plugin and channel settings.
   Future<void> init() async {
     if (kIsWeb || _initialized) return;
 
@@ -35,7 +33,6 @@ class NotificationService {
 
     await _plugin.initialize(initSettings);
 
-    // Create high-importance notification channel for Android 8.0+
     const androidChannel = AndroidNotificationChannel(
       channelId,
       channelName,
@@ -55,7 +52,6 @@ class NotificationService {
     _initialized = true;
   }
 
-  /// Requests notification permission from user (Android 13+ & iOS).
   Future<bool?> requestPermission() async {
     if (kIsWeb) return false;
 
@@ -80,7 +76,6 @@ class NotificationService {
     return true;
   }
 
-  /// Displays an instant heads-up local notification for a new booking.
   Future<void> showBookingNotification({
     required String title,
     required String body,

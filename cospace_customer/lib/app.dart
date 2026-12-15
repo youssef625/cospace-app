@@ -12,7 +12,6 @@ import 'package:cospace_customer/features/auth/view_model/auth_cubit.dart';
 import 'package:cospace_customer/features/home/view_model/home_cubit.dart';
 import 'package:cospace_customer/features/reservation/view_model/reservation_cubit.dart';
 
-/// Root widget of the Co-Working Space Customer App.
 class CoSpaceCustomerApp extends StatelessWidget {
   const CoSpaceCustomerApp({super.key});
 
@@ -44,18 +43,15 @@ class CoSpaceCustomerApp extends StatelessWidget {
                     debugShowCheckedModeBanner: false,
                     title: 'CoSpace',
 
-                    // ── Theme ──
                     theme: AppTheme.lightTheme,
                     darkTheme: AppTheme.darkTheme,
                     themeMode: themeMode,
 
-                    // ── Localization ──
                     locale: locale,
                     supportedLocales: AppLocalizations.supportedLocales,
                     localizationsDelegates:
                         AppLocalizations.localizationsDelegates,
 
-                    // ── Lock text scaling ──
                     builder: (context, child) {
                       return MediaQuery(
                         data: MediaQuery.of(context).copyWith(

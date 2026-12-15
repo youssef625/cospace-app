@@ -2,7 +2,6 @@ import 'package:equatable/equatable.dart';
 import 'package:cospace_customer/features/home/model/category_model.dart';
 import 'package:cospace_customer/features/home/model/venue_model.dart';
 
-/// Home screen states.
 abstract class HomeState extends Equatable {
   const HomeState();
 

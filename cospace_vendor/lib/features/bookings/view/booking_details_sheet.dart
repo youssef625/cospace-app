@@ -6,7 +6,6 @@ import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 import 'package:cospace_vendor/features/bookings/model/reservation_model.dart';
 import 'package:cospace_vendor/shared/custom_button.dart';
 
-/// Bottom sheet displaying detailed breakdown of a customer booking.
 class BookingDetailsSheet extends StatelessWidget {
   const BookingDetailsSheet({super.key, required this.reservation});
 

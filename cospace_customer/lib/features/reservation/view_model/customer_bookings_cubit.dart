@@ -5,7 +5,6 @@ import 'package:cospace_customer/features/reservation/model/booking_model.dart';
 import 'package:cospace_customer/features/reservation/model/reservation_repository.dart';
 import 'package:cospace_customer/features/reservation/view_model/customer_bookings_state.dart';
 
-/// Cubit managing a customer's personal bookings, cancellation, and updates.
 class CustomerBookingsCubit extends Cubit<CustomerBookingsState> {
   final ReservationRepository _repository;
   final VendorNotificationDispatcher _notificationDispatcher;
@@ -26,7 +25,6 @@ class CustomerBookingsCubit extends Cubit<CustomerBookingsState> {
     return booking.customerId;
   }
 
-  /// Starts listening to real-time bookings for the logged-in customer.
   void watchBookings(String customerId) {
     if (customerId.isEmpty) {
       if (!isClosed) {
@@ -69,7 +67,6 @@ class CustomerBookingsCubit extends Cubit<CustomerBookingsState> {
     );
   }
 
-  /// Cancels booking via Partial Update and notifies vendor.
   Future<bool> cancelBooking(
     BookingModel booking, {
     String? customerName,
@@ -116,7 +113,6 @@ class CustomerBookingsCubit extends Cubit<CustomerBookingsState> {
     }
   }
 
-  /// Updates seats count via Partial Update and notifies vendor.
   Future<bool> updateSeatsCount({
     required BookingModel booking,
     required int newSeats,
@@ -170,7 +166,6 @@ class CustomerBookingsCubit extends Cubit<CustomerBookingsState> {
     }
   }
 
-  /// Reschedules booking to new date & slot atomically and notifies vendor.
   Future<bool> reschedule({
     required BookingModel oldBooking,
     required String newDate,

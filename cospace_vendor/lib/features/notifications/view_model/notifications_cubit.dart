@@ -8,7 +8,6 @@ import 'package:cospace_vendor/features/notifications/model/notifications_reposi
 import 'package:cospace_vendor/features/notifications/model/vendor_notification_model.dart';
 import 'package:cospace_vendor/features/notifications/view_model/notifications_state.dart';
 
-/// Cubit listening to real-time booking notifications and triggering local notifications.
 class NotificationsCubit extends Cubit<NotificationsState> {
   final NotificationsRepository _repository;
   final NotificationService _notificationService;
@@ -25,7 +24,6 @@ class NotificationsCubit extends Cubit<NotificationsState> {
             notificationService ?? NotificationService.instance,
         super(const NotificationsInitial());
 
-  /// Listens to incoming real-time notifications from Customer App bookings.
   void listenToNotifications() {
     if (!isClosed) emit(const NotificationsLoading());
     _notificationsSubscription?.cancel();
@@ -87,7 +85,6 @@ class NotificationsCubit extends Cubit<NotificationsState> {
         .catchError((_) {});
   }
 
-  /// Sends a test notification without triggering duplicate local banners.
   Future<void> sendTestNotification({
     String venueName = 'Downtown CoSpace',
     String customerName = 'Ahmed Ali',
@@ -106,8 +103,6 @@ class NotificationsCubit extends Cubit<NotificationsState> {
       );
     } catch (_) {}
 
-    // If offline/local or stream hasn't completed initial load yet, show directly
-    // and mark ID known so the stream listener won't fire a duplicate banner.
     if (createdId == null || createdId == 'local_notif' || _isFirstLoad) {
       if (createdId != null && createdId != 'local_notif') {
         _knownNotificationIds.add(createdId);
@@ -145,14 +140,12 @@ class NotificationsCubit extends Cubit<NotificationsState> {
     }
   }
 
-  /// Marks a specific notification as read.
   Future<void> markAsRead(String id) async {
     try {
       await _repository.markAsRead(id);
     } catch (_) {}
   }
 
-  /// Marks all notifications as read.
   Future<void> markAllAsRead() async {
     try {
       await _repository.markAllAsRead();

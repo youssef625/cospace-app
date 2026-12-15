@@ -6,7 +6,6 @@ import 'package:cospace_vendor/features/categories/model/categories_repository.d
 import 'package:cospace_vendor/shared/custom_button.dart';
 import 'package:cospace_vendor/shared/custom_text_field.dart';
 
-/// Modal dialog / sheet to enter and submit a new workspace category.
 class AddCategoryDialog extends StatefulWidget {
   const AddCategoryDialog({super.key, required this.onAdd});
 

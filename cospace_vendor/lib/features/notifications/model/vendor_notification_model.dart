@@ -3,7 +3,6 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:equatable/equatable.dart';
 import 'package:cospace_vendor/l10n/app_localizations.dart';
 
-/// Notification event dispatched by Customer App upon successful room booking.
 class VendorNotificationModel extends Equatable {
   final String id;
   final String venueId;
@@ -14,7 +13,7 @@ class VendorNotificationModel extends Equatable {
   final String timeSlot;
   final DateTime? createdAt;
   final bool isRead;
-  final String type; // 'booking_created', 'booking_cancelled', 'booking_rescheduled', 'booking_seats_updated'
+  final String type;
   final String? title;
   final String? message;
   final String? oldDate;
@@ -69,7 +68,6 @@ class VendorNotificationModel extends Equatable {
     return '$name قام بحجز غرفة رقم #$roomNumber في $venueName يوم $reservationDate الساعة $timeSlot';
   }
 
-  /// Localized notification title resolved from structured [type].
   String localizedTitle(AppLocalizations l10n) {
     if (isCancellation) return l10n.notifBookingCancelledTitle;
     if (isRescheduled) return l10n.notifBookingRescheduledTitle;
@@ -79,7 +77,6 @@ class VendorNotificationModel extends Equatable {
     return l10n.notifBookingCreatedTitle;
   }
 
-  /// Localized notification message resolved from structured fields.
   String localizedMessage(AppLocalizations l10n) {
     final name = customerName.trim().isNotEmpty
         ? customerName.trim()

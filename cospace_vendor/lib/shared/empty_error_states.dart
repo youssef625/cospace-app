@@ -4,7 +4,6 @@ import 'package:cospace_vendor/core/constants/app_icons.dart';
 import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 
-/// Displays an empty-state placeholder (e.g. no categories or bookings).
 class EmptyStateWidget extends StatelessWidget {
   const EmptyStateWidget({
     super.key,
@@ -70,7 +69,6 @@ class EmptyStateWidget extends StatelessWidget {
   }
 }
 
-/// Displays an error-state placeholder with an optional retry button.
 class ErrorStateWidget extends StatelessWidget {
   const ErrorStateWidget({
     super.key,

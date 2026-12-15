@@ -8,8 +8,6 @@ import 'package:cospace_vendor/core/constants/app_sizes.dart';
 import 'package:cospace_vendor/core/services/location_service.dart';
 import 'package:cospace_vendor/core/utils/extensions/context_extensions.dart';
 
-/// Field ensuring automatic GPS location capture for the workspace.
-/// Manual coordinate typing is strictly prohibited per vendor business rules.
 class VenueGpsLocationField extends StatefulWidget {
   const VenueGpsLocationField({
     super.key,

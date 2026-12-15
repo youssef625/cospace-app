@@ -9,7 +9,6 @@ import 'package:cospace_customer/features/auth/view_model/auth_cubit.dart';
 import 'package:cospace_customer/features/auth/view_model/auth_state.dart';
 import 'package:cospace_customer/features/home/view/customer_home_screen.dart';
 
-/// Restores the session and shows login or home.
 class AuthGate extends StatefulWidget {
   const AuthGate({super.key});
 
@@ -86,7 +85,6 @@ class _AuthSplash extends StatelessWidget {
   }
 }
 
-/// Nested navigator so register can be pushed without covering home.
 class _AuthFlow extends StatelessWidget {
   const _AuthFlow();
 
